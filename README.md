@@ -1,23 +1,4 @@
 
-## Requirements
-- Discuss the requirements of the project, check if anything is needed that is important and that needs to be communicated.
-- If it is communicated , then it is good and you are able to show what is going on
-- You should Spiecify what tools are being used as well.
-
-## High Level Design
-- Provide a high level design so a product manager can read it
-	- We want to balance being too technical or too hand wavy in our explanation
-	- We want both the senior engineer and the product manager be comfortable with what we say
-	- 
-## Avoid Overcomplicating
-- There are a bunch of ideas that can overcomplicate it, like the deep technical stuff in the app, it can be a time waster and it will bore the reader.
-## Case studies
-
-
-
-
-
-
 
 ## Requirements
 - Clearly outline the **functional** and **non-functional** requirements.
